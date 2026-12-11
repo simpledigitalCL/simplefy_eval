@@ -8,4 +8,4 @@ Convierte en campos de modulo (upgrade-safe) los que antes eran manuales/Studio:
 
 Sin logica ni vistas: solo define los campos para que sobrevivan upgrades y queden versionados. Al instalar, Odoo adopta los campos manuales existentes del mismo nombre preservando los datos.
 
-Compatibilidad: Odoo 19. Licencia: LGPL-3.
+Compatibilidad: Odoo 19. Licencia: OPL-1 (propietaria).

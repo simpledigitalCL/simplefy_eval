@@ -16,7 +16,7 @@ Campos:
     "author": "Simpledigital",
     "website": "https://simpledigital.cl",
     "category": "Sales/CRM",
-    "license": "LGPL-3",
+    "license": "OPL-1",
     "depends": ["crm", "sale_management", "product"],
     "data": [],
     "installable": True,
